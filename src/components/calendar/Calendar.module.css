@@ -1,0 +1,17 @@
+.container {
+  position: relative;
+}
+
+.filters {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+  align-items: flex-end;
+}
+
+.formActions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.25rem;
+}

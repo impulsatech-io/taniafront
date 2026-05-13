@@ -1,0 +1,16 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 100px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.sm { padding: 0.15rem 0.6rem; font-size: 0.78rem; }
+.md { padding: 0.25rem 0.75rem; font-size: 0.85rem; }
+
+.success { background: rgba(143, 188, 143, 0.15); color: var(--color-mint); }
+.danger { background: rgba(201, 112, 94, 0.15); color: var(--color-red); }
+.warning { background: rgba(212, 168, 83, 0.15); color: var(--color-gold); }
+.info { background: rgba(124, 154, 110, 0.15); color: var(--color-sage); }
+.neutral { background: rgba(139, 148, 158, 0.15); color: var(--color-text-secondary); }

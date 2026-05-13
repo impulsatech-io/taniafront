@@ -1,0 +1,128 @@
+.sidebar {
+  width: 260px;
+  background: var(--glass-bg);
+  border-right: 1px solid var(--glass-border);
+  backdrop-filter: var(--glass-backdrop);
+  padding: 2rem 1rem;
+  height: 100vh;
+  position: fixed;
+  display: flex;
+  flex-direction: column;
+  z-index: 100;
+  transition: transform var(--transition);
+}
+
+.logo {
+  font-family: var(--font-heading);
+  font-size: 1.6rem;
+  color: var(--color-sage);
+  margin-bottom: 2rem;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.logoIcon {
+  font-size: 1.8rem;
+}
+
+.nav {
+  flex: 1;
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.7rem 1rem;
+  color: var(--color-text-secondary);
+  text-decoration: none;
+  border-radius: var(--radius);
+  margin-bottom: 0.3rem;
+  transition: all var(--transition);
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.link:hover {
+  background: rgba(124, 154, 110, 0.1);
+  color: var(--color-sage);
+}
+
+.active {
+  background: rgba(124, 154, 110, 0.18);
+  color: var(--color-sage);
+  font-weight: 600;
+}
+
+.active:hover {
+  background: rgba(124, 154, 110, 0.22);
+}
+
+.footer {
+  margin-top: auto;
+  padding-top: 1rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.logoutBtn {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.7rem 1rem;
+  background: none;
+  color: var(--color-text-secondary);
+  border-radius: var(--radius);
+  width: 100%;
+  font-size: 0.95rem;
+  transition: all var(--transition);
+}
+
+.logoutBtn:hover {
+  background: rgba(201, 112, 94, 0.15);
+  color: var(--color-red);
+}
+
+.mobileToggle {
+  display: none;
+  position: fixed;
+  top: 1rem;
+  left: 1rem;
+  z-index: 200;
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
+  padding: 0.5rem;
+  border-radius: var(--radius);
+}
+
+.overlay {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    transform: translateX(-100%);
+  }
+
+  .mobileOpen {
+    transform: translateX(0);
+  }
+
+  .mobileToggle {
+    display: block;
+  }
+
+  .overlay {
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 99;
+  }
+}

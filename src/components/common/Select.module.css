@@ -1,0 +1,24 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.label {
+  font-weight: 500;
+  color: var(--color-cream);
+  font-size: 0.9rem;
+}
+
+.select {
+  width: 100%;
+}
+
+.error {
+  border-color: var(--color-red);
+}
+
+.errorText {
+  color: var(--color-red);
+  font-size: 0.8rem;
+}

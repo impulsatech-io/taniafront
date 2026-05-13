@@ -1,0 +1,52 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.label {
+  font-weight: 500;
+  color: var(--color-cream);
+  font-size: 0.9rem;
+}
+
+.inputContainer {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.icon {
+  position: absolute;
+  left: 0.75rem;
+  color: var(--color-text-secondary);
+  display: flex;
+  align-items: center;
+  pointer-events: none;
+}
+
+.input {
+  width: 100%;
+}
+
+.hasIcon {
+  padding-left: 2.5rem;
+}
+
+.error {
+  border-color: var(--color-red);
+}
+
+.error:focus {
+  box-shadow: 0 0 0 3px rgba(201, 112, 94, 0.15);
+}
+
+.errorText {
+  color: var(--color-red);
+  font-size: 0.8rem;
+}
+
+.helperText {
+  color: var(--color-text-secondary);
+  font-size: 0.8rem;
+}

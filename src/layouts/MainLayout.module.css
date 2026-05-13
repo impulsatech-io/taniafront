@@ -1,0 +1,22 @@
+.layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.main {
+  margin-left: 260px;
+  padding: 2rem;
+  flex: 1;
+  min-height: 100vh;
+  width: calc(100vw - 260px);
+  max-width: 1400px;
+}
+
+@media (max-width: 768px) {
+  .main {
+    margin-left: 0;
+    width: 100%;
+    padding: 1rem;
+    padding-top: 4rem;
+  }
+}
